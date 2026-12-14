@@ -16,11 +16,9 @@ _Updated 14 December 2026_
 
 ## Planned
 
-No additional features have been announced for a specific release. Follow the [project milestones](https://github.com/vavo/lora-pilot/milestones) for updates.
+No additional features have been announced for a specific release.
 
 ## Exploring
-
-**[Livepeer integration](https://github.com/vavo/lora-pilot/milestone/1)** would let you package and validate a LoRA for Livepeer AI from ControlPilot. The proposal includes example LoRAs and a reproducible demo. Work depends on grant approval.
 
 Have a workflow in mind? [Describe it in Discussions](https://github.com/vavo/lora-pilot/discussions) and tell us which step takes the most time.
 
