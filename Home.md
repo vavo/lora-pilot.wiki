@@ -16,4 +16,4 @@ LoRA Pilot puts dataset preparation, LoRA training and image generation in one D
 - [Workspace and services](https://github.com/vavo/lora-pilot/wiki/Workspace-and-Services) covers persistent storage, service logs, settings and integrations.
 - [Troubleshooting](https://github.com/vavo/lora-pilot/wiki/Troubleshooting) covers startup, downloads, GPU memory and interrupted runs.
 
-[Full documentation](https://github.com/vavo/lora-pilot/blob/main/docs/README.md) · [Changelog](https://github.com/vavo/lora-pilot/blob/main/CHANGELOG) · [Discussions](https://github.com/vavo/lora-pilot/discussions) · [Contributing](https://github.com/vavo/lora-pilot/blob/main/CONTRIBUTING.md)
+[Roadmap](https://github.com/vavo/lora-pilot/wiki/Roadmap) · [Full documentation](https://github.com/vavo/lora-pilot/blob/main/docs/README.md) · [Changelog](https://github.com/vavo/lora-pilot/blob/main/CHANGELOG) · [Discussions](https://github.com/vavo/lora-pilot/discussions) · [Contributing](https://github.com/vavo/lora-pilot/blob/main/CONTRIBUTING.md)

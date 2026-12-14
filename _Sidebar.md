@@ -13,6 +13,7 @@
 
 **Project**
 
+- [Roadmap](https://github.com/vavo/lora-pilot/wiki/Roadmap)
 - [Documentation](https://github.com/vavo/lora-pilot/blob/main/docs/README.md)
 - [Changelog](https://github.com/vavo/lora-pilot/blob/main/CHANGELOG)
 - [Discussions](https://github.com/vavo/lora-pilot/discussions)
