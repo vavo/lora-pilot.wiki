@@ -28,3 +28,7 @@ Have a workflow in mind? [Describe it in Discussions](https://github.com/vavo/lo
 - **[v2.5.8](https://github.com/vavo/lora-pilot/releases/tag/v2.5.8)** added the Models workflow catalog, a way to review video model downloads before installation and optional ComfyUI access protection.
 
 [All releases](https://github.com/vavo/lora-pilot/releases) · [Full changelog](https://github.com/vavo/lora-pilot/blob/main/CHANGELOG)
+
+---
+
+_Source check · 14 December 2026 · [main at 730c1ea](https://github.com/vavo/lora-pilot/commit/730c1eac2e10c1f2fc25960f0bcc4b94988c4d63)_

@@ -1,16 +1,38 @@
-## Start a guided run
+## Choose the form you see
 
-1. In **Datasets**, open the dataset menu and select **Train**. Check the selected dataset and give the LoRA a name.
-2. Select the base model and **Quick test**. Review the [model files](https://github.com/vavo/lora-pilot/wiki/Models), dataset warnings and GPU settings before queueing.
-3. Open **Training queue & history → View run** to follow progress, read logs and find the saved checkpoints.
-4. [Compare the checkpoints](https://github.com/vavo/lora-pilot/wiki/Generation-and-Comparison) before committing to a longer run. **Copy to LoRA library** keeps the original files in the run directory.
+| Classic TrainPilot (v2.6 and sample guide) | LoRA page on the development build |
+| --- | --- |
+| Datasets → Train a LoRA | Datasets → Use in a new LoRA, or LoRAs → New LoRA |
+| Quick test / Balanced / Extended | Fast / Balanced / Best |
+| Add to training queue | Runs → Start Fast run, or the corresponding preset |
+| Training queue & history → View run | Open the LoRA and choose Runs |
+| Try my LoRA | Test this checkpoint |
 
-## Choose a trainer
+The preset names map to the same three profile IDs. The [orange robot guide](https://github.com/vavo/lora-pilot/wiki/Your-First-LoRA) still opens the classic form.
 
-[TrainPilot](https://github.com/vavo/lora-pilot/blob/main/docs/components/trainpilot.md) provides guided Kohya recipes. If you need more control or a different model family, check the [compatibility tables](https://github.com/vavo/lora-pilot/blob/main/docs/reference/supported-models.md) for the supported interface and configuration.
+## Run your first experiment
 
-- [Kohya SS](https://github.com/vavo/lora-pilot/blob/main/docs/components/kohya-ss.md)
-- [AI Toolkit](https://github.com/vavo/lora-pilot/blob/main/docs/components/ai-toolkit.md)
-- [Diffusion Pipe](https://github.com/vavo/lora-pilot/blob/main/docs/components/diffusion-pipe.md)
+1. Pick a [supported trainer and base model](https://github.com/vavo/lora-pilot/wiki/Choosing-a-Trainer). Check that the [dataset](https://github.com/vavo/lora-pilot/wiki/Datasets-and-Captions) and trigger match your plan.
+2. On **main**, create a named LoRA and follow **Dataset → Captions → Runs → Test**. In classic TrainPilot, select the dataset, family and output name in the setup form.
+3. Choose the short profile. Review missing models, available disk and GPU settings. Check whether another job is using GPU memory before increasing batch size.
+4. Start once. In the selected run, check the stage, logs and checkpoint list. Cache preparation can take time before a step estimate appears.
+5. [Compare a saved checkpoint](https://github.com/vavo/lora-pilot/wiki/Generation-and-Comparison). Keep the prompt and seed constant when comparing runs. Change one training setting at a time.
 
-[Training workflows](https://github.com/vavo/lora-pilot/blob/main/docs/user-guide/training-workflows.md) · [Training parameters](https://github.com/vavo/lora-pilot/blob/main/docs/getting-started/loRA-training-101/training-parameters-explained.md)
+## Recover a run
+
+In classic training history, inspect the interrupted run before choosing an action. Keep the original dataset unchanged for recovery.
+
+| Control | What happens |
+| --- | --- |
+| **Resume queue** | Waiting jobs can start again. The interrupted process stays stopped. |
+| **Resume training** | A new run restores the latest complete training state. Steps after the save need repeating. |
+| **Continue from checkpoint** | A new run starts from LoRA weights with a fresh optimizer and learning-rate schedule. |
+| **Repeat run** | A new experiment starts from the base model. |
+
+Available actions depend on saved files. If the process stopped before the first save, there may be nothing to recover.
+
+[Recovery details](https://github.com/vavo/lora-pilot/blob/730c1eac2e10c1f2fc25960f0bcc4b94988c4d63/docs/components/trainpilot.md#recovering-a-stopped-run) · [Fit a run to your GPU](https://github.com/vavo/lora-pilot/blob/730c1eac2e10c1f2fc25960f0bcc4b94988c4d63/docs/components/trainpilot.md#fit-a-run-to-your-gpu) · [Compare checkpoints](https://github.com/vavo/lora-pilot/wiki/Generation-and-Comparison)
+
+---
+
+_Source check · 14 December 2026 · [v2.6](https://github.com/vavo/lora-pilot/releases/tag/v2.6) and [main at 730c1ea](https://github.com/vavo/lora-pilot/commit/730c1eac2e10c1f2fc25960f0bcc4b94988c4d63)_
